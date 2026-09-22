@@ -19,8 +19,8 @@ The temporary environment and run outputs are excluded from the public file set.
 
 Public text was scanned for private absolute paths, personal identifiers, email addresses, common credential literals and private-key markers without printing matched values. No matches were found. Chart metadata and the final directory inventory were inspected. This is a scoped local review, not a guarantee against every possible secret pattern. A before/after content-hash check found 713 of 714 inventoried original files unchanged. One excluded operational error log changed during preparation (`outputs/logs/launchd_snapshot_0730.err`); this release workflow did not write it or launch the associated runner. Its contents were not copied. Original source, data and historical findings were unchanged.
 
-## Not yet verified
+## GitHub verification and remaining limits
 
-The included GitHub Actions workflow targets Python 3.11 and 3.14 on Ubuntu. **It has not run on GitHub.** Local execution was on macOS/Python 3.14; the other Python/OS combination and Windows instructions have not been exercised here.
+The [GitHub Actions run for the initial publication commit](https://github.com/Aleric3/propquant/actions/runs/35758520107) passed on Ubuntu with Python 3.11 and 3.14. Both jobs installed the package, passed the offline test suite and ran the synthetic demonstration. Local execution was on macOS/Python 3.14; Windows instructions have not been exercised. This CI run verifies the offline software workflow, not forecasting accuracy or live reliability.
 
 The checks above were completed before publication. Publication preparation reran all 30 tests and the synthetic demo successfully; only documentation and behavior-preserving whitespace cleanup changed. The frozen model source hash was refreshed for that whitespace cleanup. No live integration or betting operation was performed. Exact historical reproduction requires the original user-supplied snapshot. No software license is currently granted; attribution is preserved in [LICENSING.md](../LICENSING.md).

@@ -81,8 +81,8 @@
     },
     {
       "path": "docs/verification.md",
-      "bytes": 3997,
-      "sha256": "b628d65d08864cfa03781f7d2040b581d73eefbabe18514ad4925ebe3387462c"
+      "bytes": 4238,
+      "sha256": "02e73312315e30252b3c5ea5ff8b6375dceaa7d5b8ae12496ea4892e94ccabd5"
     },
     {
       "path": "examples/demo_config.json",
