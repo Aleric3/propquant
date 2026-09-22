@@ -1,0 +1,183 @@
+{
+  "schema_version": 1,
+  "scope": "Explicit public file inclusion list; excludes original Git history and real player-game data",
+  "file_count_including_manifest": 36,
+  "manifest_self_hash": "Excluded to avoid a circular hash",
+  "files": [
+    {
+      "path": ".github/workflows/offline-tests.yml",
+      "bytes": 595,
+      "sha256": "bdf2f1a31f12735b737f5f141008d874c99467d3fdaaa54192a50ec901088994"
+    },
+    {
+      "path": ".gitignore",
+      "bytes": 160,
+      "sha256": "abd422aa5540272526780cc573acb54756f51341fe119a48f25f397f207315f3"
+    },
+    {
+      "path": "LICENSING.md",
+      "bytes": 618,
+      "sha256": "ef2e4fd3b7de506e46c7ce148a7298a63b9dce2641a6ae55fed797a3d62e2aaf"
+    },
+    {
+      "path": "README.md",
+      "bytes": 6185,
+      "sha256": "a71e6c07212d409c94f9950a8a836521a3c949aaeaaf89fd6211ba0dc57bfdc6"
+    },
+    {
+      "path": "docs/data.md",
+      "bytes": 3517,
+      "sha256": "237fc1d0c9189926f5af8497d92c6c7b6f4aceb098bfdddcd1e62607f582b18f"
+    },
+    {
+      "path": "docs/figures/stability_selection.png",
+      "bytes": 59865,
+      "sha256": "e95bfe71ea9466a26e8f695f1090a69499ae857f8c03395b747cb1c5814a7d87"
+    },
+    {
+      "path": "docs/figures/tolerance_coverage.png",
+      "bytes": 54816,
+      "sha256": "c4d34bd0f35dfb0d3d70275cc43defd14444eed0f4f9e7ec25e8ca4eed290b82"
+    },
+    {
+      "path": "docs/findings/baseline_metrics.json",
+      "bytes": 6280,
+      "sha256": "e035bb47dcec02443d737045a5a182f364847d54af57be70e9b32d926dfc3b30"
+    },
+    {
+      "path": "docs/findings/forecasting.md",
+      "bytes": 2887,
+      "sha256": "14d51c361a563208a2a83e8aefafa17e3cc53623da8ad3a997b7ed5a4485a4be"
+    },
+    {
+      "path": "docs/findings/performance_metrics.json",
+      "bytes": 13235,
+      "sha256": "a52264bb220584d9e962f6bce6f61035df52c40d35b93a51ad6da69875935a88"
+    },
+    {
+      "path": "docs/findings/stability.md",
+      "bytes": 2469,
+      "sha256": "74064b9aabd78782e7559fd1ed4cad2e5df366ce7ebc405cd83d1f553bda1b4d"
+    },
+    {
+      "path": "docs/findings/stability_metrics.json",
+      "bytes": 95029,
+      "sha256": "ecdd7e95571740b292426abfe49e5c14d47bb33822f95565481197ea05b0e421"
+    },
+    {
+      "path": "docs/methods.md",
+      "bytes": 3954,
+      "sha256": "8adc21d49e965c63bc2d358f8d479227f6e9b2ad69f2b5fb171ce5a9162d4077"
+    },
+    {
+      "path": "docs/reproduction.md",
+      "bytes": 4060,
+      "sha256": "12df657fae4dcc0fee8269f2b7a9ffc536a30d8ea362f8d2d63c204342452e8b"
+    },
+    {
+      "path": "docs/source_mapping.json",
+      "bytes": 4450,
+      "sha256": "a4aef4eae65796a91a4389f983831f65d3e7c2fd38fd3cb764b44d33b9a79228"
+    },
+    {
+      "path": "docs/verification.md",
+      "bytes": 3997,
+      "sha256": "b628d65d08864cfa03781f7d2040b581d73eefbabe18514ad4925ebe3387462c"
+    },
+    {
+      "path": "examples/demo_config.json",
+      "bytes": 176,
+      "sha256": "67b24e9bfa6405bf8657b4139efb21766449a81f40c3b78ba0c141dd51db767d"
+    },
+    {
+      "path": "examples/synthetic_games.csv",
+      "bytes": 7903,
+      "sha256": "2a77e88d20e7c7fb1d1c139184b92edace94c162b4939401e92877fc534ac768"
+    },
+    {
+      "path": "propquant/__init__.py",
+      "bytes": 86,
+      "sha256": "ecdf752c9e1cef811054e1a1e59fefd8e1eb48fa9c69fba61ab818fde4b6fc3e"
+    },
+    {
+      "path": "propquant/__main__.py",
+      "bytes": 70,
+      "sha256": "a1a6d7ce8a2f1980ea8319d546eecc2c17a953c0759b555a68630a5f113767d7"
+    },
+    {
+      "path": "propquant/artifacts.py",
+      "bytes": 9556,
+      "sha256": "29a6cd8f6aadc92fb5389835f183567bf3f2efaae5ee1a4b7a133c995db319e2"
+    },
+    {
+      "path": "propquant/cli.py",
+      "bytes": 10197,
+      "sha256": "786b56504050c4806f78407ae86b99240f1eb207512c7bfcc2da03d166c3f4cd"
+    },
+    {
+      "path": "propquant/config/historical_2018_19.json",
+      "bytes": 756,
+      "sha256": "47dd8ef50f2d875e28ae0f77056645e67e439b5a29161532b84e5a02b6537a56"
+    },
+    {
+      "path": "propquant/demo.py",
+      "bytes": 1187,
+      "sha256": "7e24f94ad68baed9b6bbd071e7f4dd582a1bc56a9426154ed64a281c7ca8c24a"
+    },
+    {
+      "path": "propquant/evaluation.py",
+      "bytes": 5990,
+      "sha256": "ecb37713cc2a9bb2139e59d645d1bd523ae5408d45b9cc1388874ddf2eab6f5a"
+    },
+    {
+      "path": "propquant/model.py",
+      "bytes": 4601,
+      "sha256": "fe4212dd6d7d06bce404d71fa2b26dc2f8da663c2afe1151269ed401cbd15470"
+    },
+    {
+      "path": "propquant/performance.py",
+      "bytes": 2418,
+      "sha256": "5a8b32f8babf5a929454a85586334a7f81ab077f79b014bd6e9f71e0e7c36cd5"
+    },
+    {
+      "path": "propquant/stability.py",
+      "bytes": 6801,
+      "sha256": "56f490bf7748cbca01fc661d8985727dbf3e1f93bf53d4380c3b8b801c9b6bd2"
+    },
+    {
+      "path": "pyproject.toml",
+      "bytes": 520,
+      "sha256": "ea0aa3b64f20b0c5caae667520bbf0b3171c1b9d2960f6a168a1453ad7258126"
+    },
+    {
+      "path": "tests/test_base_evaluation.py",
+      "bytes": 4904,
+      "sha256": "adc90f060896e8f65bfe582705da3f6ef8268c61bd955ba47988fd2c9b6a6596"
+    },
+    {
+      "path": "tests/test_minutes_stability.py",
+      "bytes": 4950,
+      "sha256": "953301fb6e2f60c5ba25e088e245842a9e1e03b9c6d22f39a1cb02e579859058"
+    },
+    {
+      "path": "tests/test_performance_analysis.py",
+      "bytes": 2243,
+      "sha256": "06ef86d8732a974cc3277051301e445b9cad0b1ef3631ce6259e069a9268f107"
+    },
+    {
+      "path": "tests/test_player_points_features.py",
+      "bytes": 4011,
+      "sha256": "01d43ed88ef8be235d77429c530ccec2a45d81ac423d197210e88f57ed7540a6"
+    },
+    {
+      "path": "tests/test_projection_artifact.py",
+      "bytes": 5108,
+      "sha256": "f0f330da711636f034ff478df4c91c2dca5d2c067d75ae9a963779c138decdf3"
+    },
+    {
+      "path": "tests/test_release_workflow.py",
+      "bytes": 3178,
+      "sha256": "47e1a37e0aa008f59dde936c740ab50e61c5da7bbcae1484052e4d6fddb06cfa"
+    }
+  ]
+}

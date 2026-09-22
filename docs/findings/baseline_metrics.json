@@ -1,0 +1,222 @@
+{
+  "scope": "Corrected base MU only; not context-adjusted, sigma calibration, or daily strategy",
+  "input_sha256": "666a05602cd58836532ce691ed1a5a1c843a106d65692f56589aa139bf209f98",
+  "blocks": {
+    "development": {
+      "raw_player_games": 16393,
+      "eligible_appearances": 16333,
+      "paired_predictions": 14893,
+      "coverage_denominator": 16393,
+      "dates": [
+        "2018-10-22",
+        "2019-01-31"
+      ],
+      "distinct_games": 726,
+      "players": 461,
+      "exclusions": {
+        "insufficient_history": 1440,
+        "nonpositive_minutes": 60
+      },
+      "method_finite_predictions": {
+        "BASE_MU": 14893,
+        "BASELINE_PTS_L10": 14893
+      },
+      "metrics": {
+        "BASE_MU": {
+          "n": 14893,
+          "mae": 4.585309019699153,
+          "rmse": 5.9902083894444775,
+          "mean_signed_error": -0.18717441185661096
+        },
+        "BASELINE_PTS_L10": {
+          "n": 14893,
+          "mae": 4.535388842526423,
+          "rmse": 5.894346771322531,
+          "mean_signed_error": -0.09163093559454266
+        }
+      },
+      "mae_base_minus_baseline": 0.04992017717273001,
+      "prior_minutes_breakdown": {
+        "<10": {
+          "n": 1293,
+          "metrics": {
+            "BASE_MU": {
+              "n": 1293,
+              "mae": 3.0535017835325733,
+              "rmse": 4.238874651713268,
+              "mean_signed_error": -1.0103653223953002
+            },
+            "BASELINE_PTS_L10": {
+              "n": 1293,
+              "mae": 2.8968272382425515,
+              "rmse": 4.046356154873423,
+              "mean_signed_error": -0.9907008433690567
+            }
+          }
+        },
+        "10\u2013<20": {
+          "n": 4234,
+          "metrics": {
+            "BASE_MU": {
+              "n": 4234,
+              "mae": 3.8772415355103136,
+              "rmse": 5.0419920087364964,
+              "mean_signed_error": -0.4141695218609423
+            },
+            "BASELINE_PTS_L10": {
+              "n": 4234,
+              "mae": 3.825631790269249,
+              "rmse": 4.919382683623091,
+              "mean_signed_error": -0.2905596981352768
+            }
+          }
+        },
+        "20\u2013<30": {
+          "n": 5525,
+          "metrics": {
+            "BASE_MU": {
+              "n": 5525,
+              "mae": 4.636028860582595,
+              "rmse": 5.900483764652625,
+              "mean_signed_error": -0.22289150747644398
+            },
+            "BASELINE_PTS_L10": {
+              "n": 5525,
+              "mae": 4.64138023414494,
+              "rmse": 5.8491326263929855,
+              "mean_signed_error": -0.09658040652158295
+            }
+          }
+        },
+        "30+": {
+          "n": 3841,
+          "metrics": {
+            "BASE_MU": {
+              "n": 3841,
+              "mae": 5.80852103832397,
+              "rmse": 7.41478734418227,
+              "mean_signed_error": 0.39153428285425657
+            },
+            "BASELINE_PTS_L10": {
+              "n": 3841,
+              "mae": 5.716896021621353,
+              "rmse": 7.30156402949005,
+              "mean_signed_error": 0.43742597620493995
+            }
+          }
+        }
+      }
+    },
+    "evaluation": {
+      "raw_player_games": 9708,
+      "eligible_appearances": 9678,
+      "paired_predictions": 9563,
+      "coverage_denominator": 9708,
+      "dates": [
+        "2019-02-01",
+        "2019-04-10"
+      ],
+      "distinct_games": 461,
+      "players": 464,
+      "exclusions": {
+        "insufficient_history": 115,
+        "nonpositive_minutes": 30
+      },
+      "method_finite_predictions": {
+        "BASE_MU": 9563,
+        "BASELINE_PTS_L10": 9563
+      },
+      "metrics": {
+        "BASE_MU": {
+          "n": 9563,
+          "mae": 4.670052495676974,
+          "rmse": 6.153992774808731,
+          "mean_signed_error": -0.34027975234912455
+        },
+        "BASELINE_PTS_L10": {
+          "n": 9563,
+          "mae": 4.691814018646602,
+          "rmse": 6.166329605622915,
+          "mean_signed_error": -0.25418195790986753
+        }
+      },
+      "mae_base_minus_baseline": -0.02176152296962819,
+      "prior_minutes_breakdown": {
+        "<10": {
+          "n": 820,
+          "metrics": {
+            "BASE_MU": {
+              "n": 820,
+              "mae": 3.214010328699949,
+              "rmse": 4.942146001843769,
+              "mean_signed_error": -1.4267356251973957
+            },
+            "BASELINE_PTS_L10": {
+              "n": 820,
+              "mae": 3.1806896051103366,
+              "rmse": 4.893743939370156,
+              "mean_signed_error": -1.4470320363917928
+            }
+          }
+        },
+        "10\u2013<20": {
+          "n": 2787,
+          "metrics": {
+            "BASE_MU": {
+              "n": 2787,
+              "mae": 3.9098129804005732,
+              "rmse": 5.20066652379735,
+              "mean_signed_error": -0.7254216493496108
+            },
+            "BASELINE_PTS_L10": {
+              "n": 2787,
+              "mae": 3.9451626314920185,
+              "rmse": 5.22707857809188,
+              "mean_signed_error": -0.6618657485718842
+            }
+          }
+        },
+        "20\u2013<30": {
+          "n": 3533,
+          "metrics": {
+            "BASE_MU": {
+              "n": 3533,
+              "mae": 4.902865119778803,
+              "rmse": 6.255269908835236,
+              "mean_signed_error": -0.24042314128568829
+            },
+            "BASELINE_PTS_L10": {
+              "n": 3533,
+              "mae": 4.925332690864816,
+              "rmse": 6.276237532818079,
+              "mean_signed_error": -0.13921293113905625
+            }
+          }
+        },
+        "30+": {
+          "n": 2423,
+          "metrics": {
+            "BASE_MU": {
+              "n": 2423,
+              "mae": 5.697792943487428,
+              "rmse": 7.282903747908388,
+              "mean_signed_error": 0.32480108784436174
+            },
+            "BASELINE_PTS_L10": {
+              "n": 2423,
+              "mae": 5.721536662539552,
+              "rmse": 7.287095796283986,
+              "mean_signed_error": 0.4507979089283258
+            }
+          }
+        }
+      }
+    }
+  },
+  "environment": {
+    "python": "3.14.3",
+    "pandas": "3.0.0",
+    "numpy": "2.4.2",
+    "matplotlib": "3.10.8"
+  }
+}

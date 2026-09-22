@@ -1,0 +1,25 @@
+{
+  "development_start": "2018-10-16",
+  "development_end": "2019-01-31",
+  "evaluation_start": "2019-02-01",
+  "evaluation_end": "2019-04-10",
+  "input_sha256": "666a05602cd58836532ce691ed1a5a1c843a106d65692f56589aa139bf209f98",
+  "dataset_kind": "historical",
+  "scope": "Corrected base MU only; not context-adjusted, sigma calibration, or daily strategy",
+  "model_sha256": "fe4212dd6d7d06bce404d71fa2b26dc2f8da663c2afe1151269ed401cbd15470",
+  "expected_stability_cutoffs": {
+    "development_n": 11798,
+    "volatility_tertiles": [
+      4.453463071962457,
+      5.9479221395187905
+    ],
+    "prior_mean_minutes_tertiles": [
+      19.8,
+      28.6
+    ],
+    "reliability": {
+      "p50": 5.125101625008682,
+      "p75": 6.477310827461931
+    }
+  }
+}

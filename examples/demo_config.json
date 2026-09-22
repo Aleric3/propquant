@@ -1,0 +1,7 @@
+{
+  "dataset_kind": "synthetic",
+  "development_start": "2025-01-01",
+  "development_end": "2025-01-15",
+  "evaluation_start": "2025-01-16",
+  "evaluation_end": "2025-01-30"
+}

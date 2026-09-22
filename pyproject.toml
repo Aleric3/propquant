@@ -1,0 +1,20 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "propquant"
+version = "0.1.0"
+description = "Offline NBA player-points forecasting, provenance, and chronological evaluation"
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = ["numpy==2.4.2", "pandas==3.0.0", "matplotlib==3.10.8"]
+
+[project.scripts]
+propquant = "propquant.cli:main"
+
+[tool.setuptools.packages.find]
+include = ["propquant*"]
+
+[tool.setuptools.package-data]
+propquant = ["config/*.json"]

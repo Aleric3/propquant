@@ -1,0 +1,463 @@
+{
+  "scope": "Corrected base MU only; not context-adjusted, sigma calibration, or daily strategy",
+  "blocks": {
+    "development": {
+      "n": 14893,
+      "dates": 100,
+      "methods": {
+        "model": {
+          "mae": 4.585309019699153,
+          "rmse": 5.9902083894444775,
+          "median_absolute_error": 3.6505077239163057,
+          "mean_signed_error": -0.18717441185661088,
+          "within_3_count": 6272,
+          "within_3_percent": 42.11374471228094,
+          "within_5_count": 9484,
+          "within_5_percent": 63.68092392399114
+        },
+        "baseline": {
+          "mae": 4.535388842526423,
+          "rmse": 5.894346771322531,
+          "median_absolute_error": 3.6999999999999993,
+          "mean_signed_error": -0.09163093559454266,
+          "within_3_count": 6421,
+          "within_3_percent": 43.11421473175317,
+          "within_5_count": 9641,
+          "within_5_percent": 64.73511045457597
+        }
+      },
+      "wins": {
+        "count": 7306,
+        "percent": 49.056603773584904
+      },
+      "ties": {
+        "count": 21,
+        "percent": 0.1410058416705835
+      },
+      "losses": {
+        "count": 7566,
+        "percent": 50.80239038474451
+      },
+      "mae_reduction": {
+        "absolute_points": -0.04992017717273001,
+        "percent": -1.1006813066312995
+      },
+      "rmse_reduction": {
+        "absolute_points": -0.09586161812194671,
+        "percent": -1.626331497636641
+      },
+      "bootstrap": {
+        "mae_model_minus_baseline": [
+          0.025562345111157715,
+          0.07388862765506786
+        ],
+        "mae_absolute_reduction": [
+          -0.07388862765506787,
+          -0.025562345111157722
+        ],
+        "mae_relative_reduction_percent": [
+          -1.630811239900615,
+          -0.5644715114107162
+        ]
+      }
+    },
+    "evaluation": {
+      "n": 9563,
+      "dates": 62,
+      "methods": {
+        "model": {
+          "mae": 4.670052495676974,
+          "rmse": 6.153992774808731,
+          "median_absolute_error": 3.629538587609587,
+          "mean_signed_error": -0.34027975234912455,
+          "within_3_count": 4059,
+          "within_3_percent": 42.4448394855171,
+          "within_5_count": 6093,
+          "within_5_percent": 63.71431559134163
+        },
+        "baseline": {
+          "mae": 4.691814018646602,
+          "rmse": 6.166329605622915,
+          "median_absolute_error": 3.6999999999999993,
+          "mean_signed_error": -0.25418195790986753,
+          "within_3_count": 4043,
+          "within_3_percent": 42.2775279723936,
+          "within_5_count": 6122,
+          "within_5_percent": 64.01756770887796
+        }
+      },
+      "wins": {
+        "count": 4868,
+        "percent": 50.9045278678239
+      },
+      "ties": {
+        "count": 4,
+        "percent": 0.041827878280874205
+      },
+      "losses": {
+        "count": 4691,
+        "percent": 49.05364425389522
+      },
+      "mae_reduction": {
+        "absolute_points": 0.02176152296962819,
+        "percent": 0.46381895964208536
+      },
+      "rmse_reduction": {
+        "absolute_points": 0.012336830814184019,
+        "percent": 0.20006765131293638
+      },
+      "bootstrap": {
+        "mae_model_minus_baseline": [
+          -0.052542909147348514,
+          0.009252537067686918
+        ],
+        "mae_absolute_reduction": [
+          -0.009252537067686938,
+          0.0525429091473485
+        ],
+        "mae_relative_reduction_percent": [
+          -0.1988315831303659,
+          1.1177535232654199
+        ]
+      }
+    }
+  },
+  "monthly": {
+    "2018-10": {
+      "n": 1210,
+      "dates": 10,
+      "methods": {
+        "model": {
+          "mae": 5.025989899482653,
+          "rmse": 6.558228264867452,
+          "median_absolute_error": 4.118558399017688,
+          "mean_signed_error": -0.13820137403366012,
+          "within_3_count": 470,
+          "within_3_percent": 38.84297520661157,
+          "within_5_count": 714,
+          "within_5_percent": 59.008264462809926
+        },
+        "baseline": {
+          "mae": 4.823481896890987,
+          "rmse": 6.294810488741946,
+          "median_absolute_error": 4.0,
+          "mean_signed_error": 0.09052243211334106,
+          "within_3_count": 488,
+          "within_3_percent": 40.33057851239669,
+          "within_5_count": 758,
+          "within_5_percent": 62.64462809917355
+        }
+      },
+      "wins": {
+        "count": 555,
+        "percent": 45.867768595041326
+      },
+      "ties": {
+        "count": 3,
+        "percent": 0.24793388429752067
+      },
+      "losses": {
+        "count": 652,
+        "percent": 53.884297520661164
+      },
+      "mae_reduction": {
+        "absolute_points": -0.20250800259166546,
+        "percent": -4.198377995824833
+      },
+      "rmse_reduction": {
+        "absolute_points": -0.26341777612550654,
+        "percent": -4.184681597589321
+      }
+    },
+    "2018-11": {
+      "n": 4523,
+      "dates": 29,
+      "methods": {
+        "model": {
+          "mae": 4.557071120820431,
+          "rmse": 5.952037440486017,
+          "median_absolute_error": 3.660818426843641,
+          "mean_signed_error": -0.09003302420178444,
+          "within_3_count": 1896,
+          "within_3_percent": 41.91908025646695,
+          "within_5_count": 2908,
+          "within_5_percent": 64.29361043555163
+        },
+        "baseline": {
+          "mae": 4.492830032742701,
+          "rmse": 5.839589465137418,
+          "median_absolute_error": 3.666666666666666,
+          "mean_signed_error": -0.029785593211416786,
+          "within_3_count": 1924,
+          "within_3_percent": 42.53813840371435,
+          "within_5_count": 2965,
+          "within_5_percent": 65.55383594959098
+        }
+      },
+      "wins": {
+        "count": 2189,
+        "percent": 48.39708158302012
+      },
+      "ties": {
+        "count": 10,
+        "percent": 0.2210921954455008
+      },
+      "losses": {
+        "count": 2324,
+        "percent": 51.381826221534375
+      },
+      "mae_reduction": {
+        "absolute_points": -0.06424108807772999,
+        "percent": -1.4298579650143868
+      },
+      "rmse_reduction": {
+        "absolute_points": -0.11244797534859963,
+        "percent": -1.9256143949830469
+      }
+    },
+    "2018-12": {
+      "n": 4526,
+      "dates": 30,
+      "methods": {
+        "model": {
+          "mae": 4.607472337115742,
+          "rmse": 6.049352372700891,
+          "median_absolute_error": 3.5937769429671187,
+          "mean_signed_error": -0.2264255976933175,
+          "within_3_count": 1920,
+          "within_3_percent": 42.42156429518339,
+          "within_5_count": 2886,
+          "within_5_percent": 63.764913831197525
+        },
+        "baseline": {
+          "mae": 4.582570106404618,
+          "rmse": 5.973891026536072,
+          "median_absolute_error": 3.6999999999999993,
+          "mean_signed_error": -0.1313173796547637,
+          "within_3_count": 1965,
+          "within_3_percent": 43.41581970835174,
+          "within_5_count": 2909,
+          "within_5_percent": 64.27308882015025
+        }
+      },
+      "wins": {
+        "count": 2247,
+        "percent": 49.6464869642068
+      },
+      "ties": {
+        "count": 6,
+        "percent": 0.13256738842244808
+      },
+      "losses": {
+        "count": 2273,
+        "percent": 50.220945647370755
+      },
+      "mae_reduction": {
+        "absolute_points": -0.024902230711123963,
+        "percent": -0.543411887497815
+      },
+      "rmse_reduction": {
+        "absolute_points": -0.07546134616481925,
+        "percent": -1.2631858503882871
+      }
+    },
+    "2019-01": {
+      "n": 4634,
+      "dates": 31,
+      "methods": {
+        "model": {
+          "mae": 4.4761560152673345,
+          "rmse": 5.811273302703456,
+          "median_absolute_error": 3.5856766988831126,
+          "mean_signed_error": -0.25644005817331705,
+          "within_3_count": 1986,
+          "within_3_percent": 42.857142857142854,
+          "within_5_count": 2976,
+          "within_5_percent": 64.22097539922314
+        },
+        "baseline": {
+          "mae": 4.455621578943763,
+          "rmse": 5.7596724427181405,
+          "median_absolute_error": 3.6000000000000014,
+          "mean_signed_error": -0.16079606565687707,
+          "within_3_count": 2044,
+          "within_3_percent": 44.10876132930513,
+          "within_5_count": 3009,
+          "within_5_percent": 64.9331031506258
+        }
+      },
+      "wins": {
+        "count": 2315,
+        "percent": 49.95684074233923
+      },
+      "ties": {
+        "count": 2,
+        "percent": 0.04315925766076824
+      },
+      "losses": {
+        "count": 2317,
+        "percent": 50.0
+      },
+      "mae_reduction": {
+        "absolute_points": -0.020534436323571548,
+        "percent": -0.4608658064816937
+      },
+      "rmse_reduction": {
+        "absolute_points": -0.051600859985315495,
+        "percent": -0.8958992112572932
+      }
+    },
+    "2019-02": {
+      "n": 3274,
+      "dates": 22,
+      "methods": {
+        "model": {
+          "mae": 4.642910267827808,
+          "rmse": 6.061036641601382,
+          "median_absolute_error": 3.641031651781633,
+          "mean_signed_error": -0.1630078574732409,
+          "within_3_count": 1399,
+          "within_3_percent": 42.730604764813684,
+          "within_5_count": 2078,
+          "within_5_percent": 63.46976175931582
+        },
+        "baseline": {
+          "mae": 4.700354646032716,
+          "rmse": 6.095354421892725,
+          "median_absolute_error": 3.8,
+          "mean_signed_error": -0.027737537694776528,
+          "within_3_count": 1353,
+          "within_3_percent": 41.32559560171045,
+          "within_5_count": 2083,
+          "within_5_percent": 63.62248014660965
+        }
+      },
+      "wins": {
+        "count": 1684,
+        "percent": 51.435552840562
+      },
+      "ties": {
+        "count": 2,
+        "percent": 0.061087354917532075
+      },
+      "losses": {
+        "count": 1588,
+        "percent": 48.503359804520464
+      },
+      "mae_reduction": {
+        "absolute_points": 0.05744437820490855,
+        "percent": 1.2221285951985317
+      },
+      "rmse_reduction": {
+        "absolute_points": 0.03431778029134236,
+        "percent": 0.5630153378461958
+      }
+    },
+    "2019-03": {
+      "n": 4661,
+      "dates": 31,
+      "methods": {
+        "model": {
+          "mae": 4.556820967065672,
+          "rmse": 5.987974076130311,
+          "median_absolute_error": 3.54876781644381,
+          "mean_signed_error": -0.21203142901518152,
+          "within_3_count": 2009,
+          "within_3_percent": 43.10233855395838,
+          "within_5_count": 3007,
+          "within_5_percent": 64.51405277837374
+        },
+        "baseline": {
+          "mae": 4.554042408639062,
+          "rmse": 5.9758953765974665,
+          "median_absolute_error": 3.5999999999999996,
+          "mean_signed_error": -0.09713606317875788,
+          "within_3_count": 2021,
+          "within_3_percent": 43.35979403561468,
+          "within_5_count": 3045,
+          "within_5_percent": 65.32932847028535
+        }
+      },
+      "wins": {
+        "count": 2362,
+        "percent": 50.675820639347776
+      },
+      "ties": {
+        "count": 1,
+        "percent": 0.021454623471358077
+      },
+      "losses": {
+        "count": 2298,
+        "percent": 49.30272473718087
+      },
+      "mae_reduction": {
+        "absolute_points": -0.0027785584266100116,
+        "percent": -0.061013011678131494
+      },
+      "rmse_reduction": {
+        "absolute_points": -0.012078699532844794,
+        "percent": -0.20212367807085205
+      }
+    },
+    "2019-04": {
+      "n": 1628,
+      "dates": 9,
+      "methods": {
+        "model": {
+          "mae": 5.048821420023072,
+          "rmse": 6.776899482168715,
+          "median_absolute_error": 3.843211595190536,
+          "mean_signed_error": -1.0639613364296845,
+          "within_3_count": 651,
+          "within_3_percent": 39.98771498771499,
+          "within_5_count": 1008,
+          "within_5_percent": 61.91646191646192
+        },
+        "baseline": {
+          "mae": 5.0690815003315,
+          "rmse": 6.811310153588154,
+          "median_absolute_error": 3.8999999999999995,
+          "mean_signed_error": -1.159200352950353,
+          "within_3_count": 669,
+          "within_3_percent": 41.09336609336609,
+          "within_5_count": 994,
+          "within_5_percent": 61.056511056511056
+        }
+      },
+      "wins": {
+        "count": 822,
+        "percent": 50.4914004914005
+      },
+      "ties": {
+        "count": 1,
+        "percent": 0.06142506142506143
+      },
+      "losses": {
+        "count": 805,
+        "percent": 49.44717444717445
+      },
+      "mae_reduction": {
+        "absolute_points": 0.02026008030842874,
+        "percent": 0.39967951407180574
+      },
+      "rmse_reduction": {
+        "absolute_points": 0.03441067141943943,
+        "percent": 0.5051990093464194
+      }
+    }
+  },
+  "bootstrap": {
+    "draws": 10000,
+    "seed": 20260921,
+    "unit": "whole game date",
+    "interval": "95% percentile",
+    "paired": true,
+    "estimator": "pooled row-weighted error over sampled date clusters"
+  },
+  "environment": {
+    "python": "3.14.3",
+    "pandas": "3.0.0",
+    "numpy": "2.4.2",
+    "matplotlib": "3.10.8"
+  }
+}

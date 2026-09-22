@@ -1,0 +1,113 @@
+[
+  {
+    "source": "src/props/build_player_points_proj_current.py",
+    "source_sha256": "2eb8049288a59da850ace654d0e49a30acab546187cd594954e1db2c87f01aa5",
+    "release": "propquant/model.py",
+    "functions": [
+      "normalize_name",
+      "ewma",
+      "prepare_games",
+      "window_features",
+      "historical_features",
+      "next_game_projections"
+    ]
+  },
+  {
+    "source": "src/props/projection_artifact.py",
+    "source_sha256": "a106ca25232979d1f343a12ca2687e2645204b555753643bada329d95a1646f1",
+    "release": "propquant/artifacts.py",
+    "adaptation": "Removed live defaults/Git lookup; relative artifact input paths; CLI moved to unified entry point"
+  },
+  {
+    "source": "scripts/evaluate_base_projection.py",
+    "source_sha256": "ad191eb50751032815fc82037d32bd56825eeb52fcd5863d00b555ad5bed2262",
+    "release": "propquant/evaluation.py",
+    "functions": [
+      "split_labels",
+      "compare_rows",
+      "metrics",
+      "block_summary"
+    ]
+  },
+  {
+    "source": "scripts/analyze_prediction_performance.py",
+    "source_sha256": "dbc37bf30a0c1547100cafab9d02e0af745531349c75aeb50ef85435b8d07cf1",
+    "release": "propquant/performance.py",
+    "functions": [
+      "measures",
+      "bootstrap_dates"
+    ]
+  },
+  {
+    "source": "scripts/analyze_minutes_stability.py",
+    "source_sha256": "db81e8006db27ab4a2e0f5b84ce0ef57566a473f5731744bd9a3d2c71703d4f9",
+    "release": "propquant/stability.py",
+    "functions": [
+      "add_features",
+      "development_cutoffs",
+      "assignments",
+      "describe",
+      "difference",
+      "block_results",
+      "bootstrap_contrasts"
+    ]
+  },
+  {
+    "source": "tests/test_player_points_features.py",
+    "source_sha256": "8de7f1042038919a559558ebefa3c9386375f43c76d24cb9a08a14ea25666d52",
+    "release": "tests/test_player_points_features.py",
+    "adaptation": "Import paths; omit tests of excluded live/quote modules"
+  },
+  {
+    "source": "tests/test_projection_artifact.py",
+    "source_sha256": "6dbc94a9c7a9728078da49eebf3309362bcc37f9a3822a999f2a746f31cb9d11",
+    "release": "tests/test_projection_artifact.py",
+    "adaptation": "Import paths; omit tests of excluded live/quote modules"
+  },
+  {
+    "source": "tests/test_base_evaluation.py",
+    "source_sha256": "a30ca103839834daa81c92d3d1b4195ed4804a6b805a24c4011a6c174c750527",
+    "release": "tests/test_base_evaluation.py",
+    "adaptation": "Import paths; omit tests of excluded live/quote modules"
+  },
+  {
+    "source": "tests/test_performance_analysis.py",
+    "source_sha256": "be6bd81af22487507e9fa10476d41b971d37f8fe7a5c017acb7858fe89fe2cf9",
+    "release": "tests/test_performance_analysis.py",
+    "adaptation": "Import paths; omit tests of excluded live/quote modules"
+  },
+  {
+    "source": "tests/test_minutes_stability.py",
+    "source_sha256": "c18e66bcd8be926322cba1ddcc2514cd132810424c4d20e056892cf0a9b01d45",
+    "release": "tests/test_minutes_stability.py",
+    "adaptation": "Import paths; omit tests of excluded live/quote modules"
+  },
+  {
+    "source": "audit_outputs/base_evaluation_2018_19/summary.json",
+    "source_sha256": "6f58e5f51db068e9dd175c03b3b5cd538fd611a09d865d27871d16148cda8e15",
+    "release": "docs/findings/baseline_metrics.json",
+    "adaptation": "Selected aggregate keys; private paths and unrelated inventories omitted"
+  },
+  {
+    "source": "audit_outputs/performance_evidence_verified_20260921/metrics.json",
+    "source_sha256": "337c18c794210b9c549c5b9539accc72a15fa321aeb8f7c299ef2a0f2aa95d75",
+    "release": "docs/findings/performance_metrics.json",
+    "adaptation": "Selected aggregate keys; private paths and unrelated inventories omitted"
+  },
+  {
+    "source": "audit_outputs/minutes_stability_20260921/metrics.json",
+    "source_sha256": "765317fd2ad3177b95db8ea0ca28c2bc2a57af5df19f76a7310b7920b6132964",
+    "release": "docs/findings/stability_metrics.json",
+    "adaptation": "Selected aggregate keys; private paths and unrelated inventories omitted"
+  },
+  {
+    "source": "audit_outputs/performance_evidence_verified_20260921/tolerance_coverage.png",
+    "source_sha256": "c4d34bd0f35dfb0d3d70275cc43defd14444eed0f4f9e7ec25e8ca4eed290b82",
+    "release": "docs/figures/tolerance_coverage.png"
+  },
+  {
+    "source": "audit_outputs/minutes_stability_20260921/reliability_coverage_mae.png",
+    "source_sha256": "e95bfe71ea9466a26e8f695f1090a69499ae857f8c03395b747cb1c5814a7d87",
+    "release": "docs/figures/stability_selection.png"
+  }
+]
