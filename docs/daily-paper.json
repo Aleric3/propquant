@@ -1,0 +1,106 @@
+{
+  "cards": [
+    {
+      "date": "2026-11-25",
+      "published_at": "2026-11-25T21:39:13.875085+00:00",
+      "data_through": "2026-11-23",
+      "picks": [
+        {
+          "event": "698d6d78acf30f4ff4e4aaf6670249ee",
+          "player_id": 1642285,
+          "player": "Cam Spencer",
+          "teams": [
+            "LAC",
+            "MEM"
+          ],
+          "side": "Over",
+          "line": 9.5,
+          "decimal_odds": 1.95,
+          "book": "BetMGM",
+          "quote_at": "2026-11-25T21:36:50+00:00",
+          "tip": "2026-11-26T01:10:00+00:00",
+          "projection": 15.329,
+          "estimated_ev": 0.5885,
+          "model": "base",
+          "result": "pending"
+        },
+        {
+          "event": "07421d1675d6bc51bb5fa91f84a09eb3",
+          "player_id": 1630183,
+          "player": "Jaden McDaniels",
+          "teams": [
+            "MIN",
+            "OKC"
+          ],
+          "side": "Over",
+          "line": 17.5,
+          "decimal_odds": 2.0,
+          "book": "FanDuel",
+          "quote_at": "2026-11-25T21:38:19+00:00",
+          "tip": "2026-11-26T00:40:00+00:00",
+          "projection": 22.349,
+          "estimated_ev": 0.5663,
+          "model": "base",
+          "result": "pending"
+        },
+        {
+          "event": "9e203cbbc6d37b7b0d9c08cb89fe0b28",
+          "player_id": 1629008,
+          "player": "Michael Porter Jr.",
+          "teams": [
+            "BKN",
+            "MIL"
+          ],
+          "side": "Under",
+          "line": 21.5,
+          "decimal_odds": 1.98,
+          "book": "FanDuel",
+          "quote_at": "2026-11-25T21:38:17+00:00",
+          "tip": "2026-11-26T01:10:00+00:00",
+          "projection": 16.417,
+          "estimated_ev": 0.4986,
+          "model": "base",
+          "result": "pending"
+        },
+        {
+          "event": "e6df92326adb480e427bb7c10f445c60",
+          "player_id": 1629001,
+          "player": "De'Anthony Melton",
+          "teams": [
+            "GSW",
+            "SAC"
+          ],
+          "side": "Under",
+          "line": 11.5,
+          "decimal_odds": 1.96,
+          "book": "FanDuel",
+          "quote_at": "2026-11-25T21:38:16+00:00",
+          "tip": "2026-11-26T03:10:00+00:00",
+          "projection": 6.624,
+          "estimated_ev": 0.4968,
+          "model": "base",
+          "result": "pending"
+        },
+        {
+          "event": "f08629281f1510f47d91cc408f86a2a8",
+          "player_id": 1643509,
+          "player": "Meleek Thomas",
+          "teams": [
+            "CLE",
+            "NYK"
+          ],
+          "side": "Over",
+          "line": 8.5,
+          "decimal_odds": 2.0,
+          "book": "FanDuel",
+          "quote_at": "2026-11-25T21:38:16+00:00",
+          "tip": "2026-11-26T00:40:00+00:00",
+          "projection": 11.705,
+          "estimated_ev": 0.4488,
+          "model": "base",
+          "result": "pending"
+        }
+      ]
+    }
+  ]
+}
