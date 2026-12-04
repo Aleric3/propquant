@@ -111,6 +111,108 @@
           "units": -1
         }
       ]
+    },
+    {
+      "date": "2026-12-03",
+      "published_at": "2026-12-04T00:27:41.459791+00:00",
+      "data_through": "2026-12-02",
+      "picks": [
+        {
+          "event": "3501807d08043d51846c1b0560635af4",
+          "player_id": 1630581,
+          "player": "Josh Giddey",
+          "teams": [
+            "CHI",
+            "CLE"
+          ],
+          "side": "Under",
+          "line": 13.5,
+          "decimal_odds": 1.85,
+          "book": "DraftKings",
+          "quote_at": "2026-12-04T00:27:28+00:00",
+          "tip": "2026-12-04T01:10:00+00:00",
+          "projection": 9.03,
+          "estimated_ev": 0.3642,
+          "model": "base",
+          "result": "pending"
+        },
+        {
+          "event": "3501807d08043d51846c1b0560635af4",
+          "player_id": 1643509,
+          "player": "Meleek Thomas",
+          "teams": [
+            "CHI",
+            "CLE"
+          ],
+          "side": "Over",
+          "line": 10.5,
+          "decimal_odds": 2.0,
+          "book": "FanDuel",
+          "quote_at": "2026-12-04T00:26:30+00:00",
+          "tip": "2026-12-04T01:10:00+00:00",
+          "projection": 12.08,
+          "estimated_ev": 0.2256,
+          "model": "base",
+          "result": "pending"
+        },
+        {
+          "event": "3501807d08043d51846c1b0560635af4",
+          "player_id": 1630200,
+          "player": "Tre Jones",
+          "teams": [
+            "CHI",
+            "CLE"
+          ],
+          "side": "Over",
+          "line": 13.5,
+          "decimal_odds": 2.05,
+          "book": "BetMGM",
+          "quote_at": "2026-12-04T00:26:12+00:00",
+          "tip": "2026-12-04T01:10:00+00:00",
+          "projection": 14.93,
+          "estimated_ev": 0.2109,
+          "model": "base",
+          "result": "pending"
+        },
+        {
+          "event": "3501807d08043d51846c1b0560635af4",
+          "player_id": 1630171,
+          "player": "Isaac Okoro",
+          "teams": [
+            "CHI",
+            "CLE"
+          ],
+          "side": "Under",
+          "line": 9.5,
+          "decimal_odds": 1.85,
+          "book": "FanDuel",
+          "quote_at": "2026-12-04T00:26:30+00:00",
+          "tip": "2026-12-04T01:10:00+00:00",
+          "projection": 7.498,
+          "estimated_ev": 0.2054,
+          "model": "base",
+          "result": "pending"
+        },
+        {
+          "event": "c2d0bca6e7481862bbe33b6af92850ed",
+          "player_id": 1630166,
+          "player": "Deni Avdija",
+          "teams": [
+            "POR",
+            "UTA"
+          ],
+          "side": "Under",
+          "line": 23.5,
+          "decimal_odds": 1.95,
+          "book": "BetMGM",
+          "quote_at": "2026-12-04T00:25:54+00:00",
+          "tip": "2026-12-04T03:10:00+00:00",
+          "projection": 21.162,
+          "estimated_ev": 0.1877,
+          "model": "base",
+          "result": "pending"
+        }
+      ]
     }
   ]
 }
