@@ -134,7 +134,9 @@
           "projection": 9.03,
           "estimated_ev": 0.3642,
           "model": "base",
-          "result": "pending"
+          "result": "win",
+          "actual_points": 12,
+          "units": 0.85
         },
         {
           "event": "3501807d08043d51846c1b0560635af4",
@@ -153,7 +155,9 @@
           "projection": 12.08,
           "estimated_ev": 0.2256,
           "model": "base",
-          "result": "pending"
+          "result": "loss",
+          "actual_points": 5,
+          "units": -1
         },
         {
           "event": "3501807d08043d51846c1b0560635af4",
@@ -172,7 +176,9 @@
           "projection": 14.93,
           "estimated_ev": 0.2109,
           "model": "base",
-          "result": "pending"
+          "result": "loss",
+          "actual_points": 13,
+          "units": -1
         },
         {
           "event": "3501807d08043d51846c1b0560635af4",
@@ -191,7 +197,9 @@
           "projection": 7.498,
           "estimated_ev": 0.2054,
           "model": "base",
-          "result": "pending"
+          "result": "win",
+          "actual_points": 5,
+          "units": 0.85
         },
         {
           "event": "c2d0bca6e7481862bbe33b6af92850ed",
@@ -210,7 +218,9 @@
           "projection": 21.162,
           "estimated_ev": 0.1877,
           "model": "base",
-          "result": "pending"
+          "result": "loss",
+          "actual_points": 27,
+          "units": -1
         }
       ]
     }
