@@ -1,5 +1,7 @@
 name: Daily paper props
 on:
+  push:
+    paths: ['scripts/**', '.github/workflows/daily-paper.yml']
   workflow_dispatch:
   schedule:
     - cron: '30 17,18 * * *'
@@ -20,10 +22,6 @@ jobs:
           python-version: '3.12'
       - name: Install forecasting dependencies
         run: python -m pip install . pyarrow==26.0.1
-      - name: Download verified runner
-        run: |
-          curl --fail --silent --show-error --retry 3 https://propquant-alex.aleric3.chatgpt.site/daily-runner.py -o /tmp/propquant-daily.py
-          echo 'c0fe527de72e185d862e0e2f1a478d56a893cb0603f42b91e71f8a3b2a0a7904  /tmp/propquant-daily.py' | sha256sum --check
       - name: Update paper ledger
         env:
           ODDS_API_KEY: ${{ secrets.ODDS_API_KEY }}
@@ -31,9 +29,9 @@ jobs:
           TZ: America/Los_Angeles
         run: |
           if [ "$SCHEDULE" = '15 15 * * *' ]; then
-            python /tmp/propquant-daily.py --settle-only
+            python scripts/daily-paper.py --settle-only
           elif [ -z "$SCHEDULE" ] || [ "$(date +%H)" = '10' ] || [ "$(date +%H)" = '11' ]; then
-            python /tmp/propquant-daily.py
+            python scripts/daily-paper.py
           fi
       - name: Publish changed ledger
         run: |
